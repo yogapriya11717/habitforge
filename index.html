@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HabitForge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>🔥 HabitForge</h2>
+
+        <ul>
+            <li><a href="#">🏠 Dashboard</a></li>
+            <li><a href="#">📅 Calendar</a></li>
+            <li><a href="#">🎯 Goals</a></li>
+            <li><a href="#">📊 Analytics</a></li>
+
+            <li>
+                <button id="darkModeBtn" onclick="toggleDarkMode()">
+                    🌙 Dark Mode
+                </button>
+            </li>
+
+            <li><a href="#">ℹ️ About</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header>
+            <h1>🔥 HabitForge Dashboard</h1>
+            <p>Build Better Habits Every Day</p>
+        </header>
+
+        <!-- Add Habit -->
+        <div class="habit-box">
+
+            <input
+                type="text"
+                id="habitInput"
+                placeholder="Enter a habit...">
+
+            <button onclick="addHabit()">
+                Add Habit
+            </button>
+
+        </div>
+
+        <!-- Habit List -->
+        <ul id="habitList"></ul>
+
+        <!-- Cheer Message -->
+        <div id="cheerMessage"></div>
+
+        <!-- Clear All -->
+        <div class="action-buttons">
+
+            <button
+                class="clear-btn"
+                onclick="clearAllHabits()">
+
+                🗑 Clear All Habits
+
+            </button>
+
+        </div>
+
+        <!-- Dashboard Cards -->
+        <div class="cards-container">
+
+            <!-- Date -->
+            <div class="stats-card">
+
+                <h2>📅 Today</h2>
+
+                <h1 id="currentDate">
+                    Loading...
+                </h1>
+
+            </div>
+
+            <!-- Progress -->
+            <div class="stats-card">
+
+                <h2>📊 Progress</h2>
+
+                <h1 id="progressPercent">
+                    0%
+                </h1>
+
+                <p id="progressText">
+                    0 of 0 habits completed
+                </p>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+            </div>
+
+            <!-- Completed Today -->
+            <div class="stats-card">
+
+                <h2>✅ Completed Today</h2>
+
+                <h1 id="completedToday">
+                    0
+                </h1>
+
+                <p>Habits Completed</p>
+
+            </div>
+
+            <!-- Goal Tracker -->
+            <div class="stats-card">
+
+                <h2>🎯 Daily Goal</h2>
+
+                <input
+                    type="number"
+                    id="goalInput"
+                    min="1"
+                    placeholder="Set Goal">
+
+                <button
+                    class="goal-btn"
+                    onclick="saveGoal()">
+
+                    Save Goal
+
+                </button>
+
+                <p id="goalStatus">
+                    Goal not set
+                </p>
+
+            </div>
+
+            <!-- Analytics -->
+            <div class="stats-card">
+
+                <h2>📈 Analytics</h2>
+
+                <p>
+                    Total Habits:
+                    <span id="totalHabits">0</span>
+                </p>
+
+                <p>
+                    Completed:
+                    <span id="completedHabits">0</span>
+                </p>
+
+                <p>
+                    Pending:
+                    <span id="pendingHabits">0</span>
+                </p>
+
+            </div>
+
+            <!-- Progress Graph -->
+            <div class="stats-card">
+
+                <h2>📈 Progress Graph</h2>
+
+                <canvas id="habitChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- App JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
