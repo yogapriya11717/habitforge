@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔥 HabitForge
 
 HabitForge is a modern habit-tracking web application designed to help users build positive habits and stay consistent every day.
@@ -46,3 +47,7 @@ First-year Computer Science Engineering student passionate about web development
 
 ---
 ⭐ If you like this project, consider giving it a star!s
+=======
+# habitforge
+my first app habitforge is to track our habits with discipline and consistency
+>>>>>>> 8a5e671da8549b3a97436f52b437021eb3957590
