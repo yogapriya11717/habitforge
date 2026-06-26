@@ -23,13 +23,10 @@ HabitForge is a modern habit-tracking web application designed to help users bui
 - Chart.js
 - Local Storage API
 
-## 🚀 Live Demo
 
-(Add your GitHub Pages link here after deployment)
 
-## 📸 Screenshots
 
-(Add screenshots after deployment)
+
 
 ## 🎯 Future Improvements
 
